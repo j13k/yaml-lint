@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "926de8755085f1df2921b5a6cde8e281",
+    "content-hash": "ca5236f1dc922134241f6fc6b8df8fe0",
     "packages": [
         {
             "name": "symfony/deprecation-contracts",
@@ -3362,16 +3362,16 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "13.3.25",
+            "version": "13.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ecsphp/ecs.git",
-                "reference": "ce1e98bedbc2d21923c421b33b4109c528c2a56d"
+                "reference": "b5d16699ff65d0ae5928360e92fbcc32a97f27a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/ce1e98bedbc2d21923c421b33b4109c528c2a56d",
-                "reference": "ce1e98bedbc2d21923c421b33b4109c528c2a56d",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/b5d16699ff65d0ae5928360e92fbcc32a97f27a2",
+                "reference": "b5d16699ff65d0ae5928360e92fbcc32a97f27a2",
                 "shasum": ""
             },
             "require": {
@@ -3404,9 +3404,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ecsphp/ecs/issues",
-                "source": "https://github.com/ecsphp/ecs/tree/13.3.25"
+                "source": "https://github.com/ecsphp/ecs/tree/13.4.0"
             },
-            "time": "2026-11-23T12:59:34+00:00"
+            "time": "2026-12-30T11:55:44+00:00",
+            "published-time": "2026-12-30T12:04:33+00:00"
         },
         {
             "name": "theseer/tokenizer",
@@ -3472,5 +3473,5 @@
     "platform-overrides": {
         "php": "8.3.0"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
